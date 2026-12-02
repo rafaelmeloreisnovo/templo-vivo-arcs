@@ -1,0 +1,48 @@
+{
+  "old_main": "f3cfbfe8e4aedca9d0aaad04c276d8dfa4817ace",
+  "new_main": "daf0995aacf679335f10d4a64be8ba49b34883cd",
+  "root_commit_reachable_from_both": "03fdde9f1b54d4b037f4afa5df16c53075d8f06a",
+  "old_is_ancestor": true,
+  "object_id_set": {
+    "old": 385,
+    "new": 2353,
+    "intersection": 385,
+    "old_only": 0,
+    "new_only": 1968,
+    "new_only_types": {
+      "commit": 523,
+      "tree": 1004,
+      "blob": 441
+    }
+  },
+  "decoded_common_objects_sha256": {
+    "old": "301793fae4d828d722f8712345b9cf0f02582991b005a318eec87f899aff204a",
+    "new": "301793fae4d828d722f8712345b9cf0f02582991b005a318eec87f899aff204a"
+  },
+  "main_path_delta": {
+    "old": 82,
+    "new": 405,
+    "identical": 74,
+    "changed": 8,
+    "old_only": 0,
+    "new_only": 323
+  },
+  "path_identity_dedup": {
+    "old": {
+      "unique": 79,
+      "duplicate_groups": 3,
+      "redundant_paths": 3
+    },
+    "new": {
+      "unique": 389,
+      "duplicate_groups": 9,
+      "redundant_paths": 16
+    }
+  },
+  "tree_manifest_sha256": {
+    "old": "047c4f71f9d2491d7546adfd13d8b22128445dd402f0638287a2d93e9d06c5d5",
+    "new": "bb9dc93813d27689c3c2cf31477c968a794103fb658decb4c8b79134c41f4b54"
+  },
+  "scope": "Two main trees and two complete pack indexes; no assertion about intermediate path deletion or other sources",
+  "claim_allowed": false
+}

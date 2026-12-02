@@ -1,0 +1,23 @@
+{
+  "proof_id": "MU-TVARCS-DRIVE-RECONCILIATION-20261202-S1",
+  "repository": "rafaelmeloreisnovo/templo-vivo-arcs",
+  "base_commit": "daf0995aacf679335f10d4a64be8ba49b34883cd",
+  "audit_date_utc": "2026-12-02",
+  "status": "EVIDENCED_SCOPED",
+  "claim_allowed": false,
+  "acceptance": {
+    "provider_sha256_match_4_of_4": true,
+    "git_verify_pack_2_of_2": true,
+    "common_object_decode_digest_equal": true,
+    "old_main_ancestor": true
+  },
+  "gaps": [
+    "original compressed export bytes not downloaded/rehashed",
+    "intermediate deletion chronology not audited",
+    "external timestamp and independent attribution not established",
+    "S15/S16 and NOVOexport semantic cross-index not executed",
+    "no runtime/CI proof"
+  ],
+  "privacy": "Only explicitly requested checksums, dates, public Git identities and path delta; no private raw content, private Drive IDs or additional private refs.",
+  "rollback": "append corrective successor or leave review branch unmerged; originals untouched"
+}

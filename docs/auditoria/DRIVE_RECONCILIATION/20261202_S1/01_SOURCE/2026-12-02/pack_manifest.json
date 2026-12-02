@@ -1,0 +1,27 @@
+{
+  "snapshot": "recent",
+  "main": "daf0995aacf679335f10d4a64be8ba49b34883cd",
+  "git_author_and_commit_time_utc": "2026-11-06T01:30:21Z",
+  "pack_git_checksum": "a2686aaf969386b89a44c748bd33a76d481614d1",
+  "pack": {
+    "size_bytes": 95117998,
+    "drive_created_utc": "2026-12-02T09:15:20.438Z",
+    "drive_modified_utc": "2026-12-02T05:03:08.000Z",
+    "sha256": "063fbd204f391903a7d68e7e098556b16d10e85f3c9cead20b26fda31a694413"
+  },
+  "idx": {
+    "size_bytes": 66956,
+    "drive_created_utc": "2026-12-02T09:15:22.509Z",
+    "drive_modified_utc": "2026-12-02T05:03:08.000Z",
+    "sha256": "0daed061b13a1743087870d085b17b4d8182d319d602f0ea68762927e3adcfe2"
+  },
+  "packed_refs_sha256_local": "57689c34477f4c6fa5289d529a6c0254bf85a4f2baeca067dcee3bdf4a57de79",
+  "pack_idx_sha256_match_provider": true,
+  "verify_pack": "PASS_SCOPED",
+  "objects": {
+    "total": 2353,
+    "commit": 614,
+    "tree": 1156,
+    "blob": 583
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "historical compressed export",
+  "size_bytes": 335697118,
+  "drive_created_utc": "2025-08-30T03:40:00.094Z",
+  "drive_modified_utc": "2025-08-15T08:52:33.498Z",
+  "drive_sha256": "b12e3868f11d889b559e2b10dd5cf3a7cff8724c253e3cc8beb1d6fbd459035c",
+  "drive_md5": "09b292888e1e8ede554462154a7fc892",
+  "verification": "PROVIDER_METADATA_ONLY",
+  "archive_byte_hash_recomputed": false,
+  "claim_allowed": false
+}
